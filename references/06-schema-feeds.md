@@ -79,15 +79,15 @@
 {
   "@context": "https://schema.org/",
   "@type": "Product",
-  "name": "شومیز حریر زنانه تولیکا مدل 33105B138",
+  "name": "شومیز حریر زنانه برند نمونه مدل MODEL-001",
   "image": [
-    "https://example.com/wp-content/uploads/shomiz-harir-toolika-33105-1.jpg",
-    "https://example.com/wp-content/uploads/shomiz-harir-toolika-33105-2.jpg"
+    "https://example.com/wp-content/uploads/shomiz-harir-toolika-MODEL-001-1.jpg",
+    "https://example.com/wp-content/uploads/shomiz-harir-toolika-MODEL-001-2.jpg"
   ],
   "description": "شومیز حریر زنانه با آستین بلند، یقه برگردان و تنخور معمولی؛ مناسب استایل روزمره و مهمانی.",
-  "sku": "33105B138",
-  "mpn": "33105B138",
-  "brand": { "@type": "Brand", "name": "تولیکا" },
+  "sku": "MODEL-001",
+  "mpn": "MODEL-001",
+  "brand": { "@type": "Brand", "name": "برند نمونه" },
   "color": "مشکی",
   "size": "M",
   "material": "حریر",
@@ -99,7 +99,7 @@
   },
   "offers": {
     "@type": "Offer",
-    "url": "https://example.com/p/shomiz-harir-toolika-33105",
+    "url": "https://example.com/p/shomiz-harir-toolika-MODEL-001",
     "priceCurrency": "IRR",
     "price": "2450000",
     "availability": "https://schema.org/InStock",
@@ -141,21 +141,21 @@
 {
   "@context": "https://schema.org/",
   "@type": "ProductGroup",
-  "name": "شومیز حریر زنانه تولیکا",
-  "productGroupID": "33105",
-  "brand": { "@type": "Brand", "name": "تولیکا" },
+  "name": "شومیز حریر زنانه برند نمونه",
+  "productGroupID": "MODEL-001",
+  "brand": { "@type": "Brand", "name": "برند نمونه" },
   "variesBy": ["https://schema.org/size", "https://schema.org/color"],
   "hasVariant": [
     {
       "@type": "Product",
-      "sku": "33105-M-BLK",
-      "name": "شومیز حریر تولیکا سایز M مشکی",
+      "sku": "MODEL-001-M-BLK",
+      "name": "شومیز حریر برند نمونه سایز M مشکی",
       "size": "M",
       "color": "مشکی",
-      "image": "https://example.com/.../33105-m-black.jpg",
+      "image": "https://example.com/.../MODEL-001-m-black.jpg",
       "offers": {
         "@type": "Offer",
-        "url": "https://example.com/p/shomiz-harir-toolika-33105?size=M&color=black",
+        "url": "https://example.com/p/shomiz-harir-toolika-MODEL-001?size=M&color=black",
         "price": "2450000",
         "priceCurrency": "IRR",
         "availability": "https://schema.org/InStock"
