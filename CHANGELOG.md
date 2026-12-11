@@ -7,6 +7,19 @@ Versioning follows [Semantic Versioning](https://semver.org/).
 
 ---
 
+## [1.0.1] — 2026-12-11
+
+### Added
+
+- `docs/fa-guide.md` — full Persian usage guide.
+- `CITATION.cff` — citation metadata.
+
+### Changed
+
+- Replaced example brand/model names with generic placeholders for public release.
+
+---
+
 ## [1.0.0] — 2026-12-11
 
 ### Added

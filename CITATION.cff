@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this skill or its reference library, please cite it."
+title: "E-commerce SEO Skill"
+abstract: >-
+  A research-backed e-commerce and retail SEO skill for AI agents, with
+  reference files covering category and product pages, faceted navigation,
+  schema and feeds, AI search/GEO, marketplaces, and the Persian/Iran market.
+authors:
+  - family-names: "Amirnejat"
+    given-names: "Navid"
+date-released: "2026-12-11"
+version: "1.0.1"
+license: MIT
+repository-code: "https://github.com/navidamirnejat-design/ecommerce-seo-skill"
+keywords:
+  - seo
+  - ecommerce
+  - retail
+  - geo
+  - ai-search
+  - persian
+  - iran
+  - woocommerce

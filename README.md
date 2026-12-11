@@ -181,7 +181,8 @@ ecommerce-seo-skill/
 ├── docs/
 │   ├── features.md           # Detailed feature guide
 │   ├── installation.md       # Platform-specific install
-│   └── research.md           # Methodology + source notes
+│   ├── research.md           # Methodology + source notes
+│   └── fa-guide.md           # Full Persian guide
 └── references/
     ├── INDEX.md              # Map of the knowledge base
     ├── 00-framework.md
@@ -243,6 +244,8 @@ MIT — see [LICENSE](LICENSE).
 **یک اسکیل سئوی فروشگاهی برای فروشگاه‌های فارسی‌زبان، به‌خصوص ووکامرس و بازار ایران.**
 
 این مخزن شامل ۱۷ فایل مرجع (حدود ۲۳٬۰۰۰ کلمه)، چک‌لیست‌های اجرایی، قالب عنوان/متا/اسکیما، اسکریپت تحلیل لاگ، و یک `SKILL.md` است که ایجنت‌های هوش مصنوعی می‌توانند آن را بارگذاری و اجرا کنند.
+
+**راهنمای کامل فارسی:** [`docs/fa-guide.md`](docs/fa-guide.md)
 
 **چه چیزی را پوشش می‌دهد؟**
 - سئوی فنی فروشگاه (کراول، ایندکس، فیلتر، صفحه‌بندی، CWV، مهاجرت)
